@@ -1,107 +1,151 @@
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mi Proyecto Web</title>
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- CSS -->
-    <link rel="stylesheet" href="styles.css">
-</head>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-<body>
-
+  <body>
     <!-- HEADER -->
     <header>
-        <h1>Mi Tienda</h1>
-        <nav>
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#productos">Productos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
+      <h1>Mi Tienda</h1>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
     </header>
 
     <!-- MAIN -->
     <main id="inicio">
+      <!-- PRODUCTOS -->
+      <section id="productos">
+        <h2>Productos</h2>
+        <div class="contenedor-productos">
+          <div class="card">
+            <img src="images/Apple.jpeg" alt="Producto" />
+            <h3>Producto 1</h3>
+            <p>Descripción breve</p>
+          </div>
 
-        <!-- PRODUCTOS -->
-        <section id="productos">
-            <h2>Productos</h2>
-            <div class="contenedor-productos">
+          <div class="card">
+            <img
+              src="images/SmartWatch D20 Y68 + Fone Sem Fio Bluetooth i12 Kit Relógio e Fone de Ouvido - Compatível Android Ios_.jpeg"
+              alt="Producto"
+            />
+            <h3>Producto 2</h3>
+            <p>Descripción breve</p>
+          </div>
 
-                <div class="card">
-                    <img src="images/Apple.jpeg" alt="Producto">
-                    <h3>Producto 1</h3>
-                    <p>Descripción breve</p>
-                </div>
+          <div class="card">
+            <img
+              src="images/Paguei baratinho e chegou rapidinho ✨.jpeg"
+              alt="Producto"
+            />
+            <h3>Producto 3</h3>
+            <p>Descripción breve</p>
+          </div>
+        </div>
+      </section>
 
-                <div class="card">
-                    <img src="images/SmartWatch D20 Y68 + Fone Sem Fio Bluetooth i12 Kit Relógio e Fone de Ouvido - Compatível Android Ios_.jpeg" alt="Producto">
-                    <h3>Producto 2</h3>
-                    <p>Descripción breve</p>
-                </div>
+      <!-- RESEÑAS -->
+      <section id="reseñas">
+        <h2>Reseñas</h2>
+        <div class="grid-reseñas">
+          <div class="reseña">Excelente producto ⭐⭐⭐⭐⭐</div>
+          <div class="reseña">Muy buena calidad ⭐⭐⭐⭐</div>
+          <div class="reseña">Lo recomiendo ⭐⭐⭐⭐⭐</div>
+          <div class="reseña">Volvería a comprar ⭐⭐⭐⭐</div>
+        </div>
+      </section>
 
-                <div class="card">
-                    <img src="images/Paguei baratinho e chegou rapidinho ✨.jpeg" alt="Producto">
-                    <h3>Producto 3</h3>
-                    <p>Descripción breve</p>
-                </div>
+      <!-- MULTIMEDIA -->
+      <section>
+        <h2>Video</h2>
+        <iframe
+          width="100%"
+          height="250"
+          src="https://www.youtube.com/embed/geJgYX-Gb-U?si=Femh5JBVix7DTCp_"
+          title="YouTube video player"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        >
+        </iframe>
+      </section>
 
+      <!-- CONTACTO -->
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <div class="form-container">
+          <h2>Contacto</h2>
+          <form action="#" method="POST">
+            <!-- Campo: Nombre -->
+            <div class="form-group">
+              <label for="nombre">Nombre completo:</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Tu nombre"
+                required
+              />
             </div>
-        </section>
 
-        <!-- RESEÑAS -->
-        <section id="reseñas">
-            <h2>Reseñas</h2>
-            <div class="grid-reseñas">
-
-                <div class="reseña">Excelente producto ⭐⭐⭐⭐⭐</div>
-                <div class="reseña">Muy buena calidad ⭐⭐⭐⭐</div>
-                <div class="reseña">Lo recomiendo ⭐⭐⭐⭐⭐</div>
-                <div class="reseña">Volvería a comprar ⭐⭐⭐⭐</div>
-
+            <!-- Campo: Correo -->
+            <div class="form-group">
+              <label for="email">Correo electrónico:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="correo@ejemplo.com"
+                required
+              />
             </div>
-        </section>
 
-        <!-- MULTIMEDIA -->
-        <section>
-            <h2>Video</h2>
-            <iframe width="100%" height="250" 
-                src="https://www.youtube.com/embed/geJgYX-Gb-U?si=Femh5JBVix7DTCp_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </iframe>
-        </section>
+            <!-- Campo: Mensaje -->
+            <div class="form-group">
+              <label for="mensaje">Mensaje o comentario:</label>
+              <textarea
+                id="mensaje"
+                name="mensaje"
+                rows="4"
+                placeholder="Escribe aquí tu mensaje..."
+                required
+              ></textarea>
+            </div>
 
-        <!-- CONTACTO -->
-        <section id="contacto">
-            <h2>Contacto</h2>
-            <form>
-                <div class="form-group">
-                     <label for="nombre">Nombre</label>
-                     <input type="text" id="nombre" name="nombre">
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Correo electrónico</label>
-                    <input type="email" id="email" name="email">
-                </div>
-
-                 <button type="submit">Enviar</button>
-            </form>
-
-
-           
-        </section>
-
+            <!-- Botón de Envío -->
+            <button type="submit" class="btn-enviar">Enviar Formulario</button>
+          </form>
+        </div>
+      </section>
     </main>
 
     <!-- FOOTER -->
     <footer>
-        <p>© 2026 Mi Proyecto Web</p>
+      <p>© 2026 Mi Proyecto Web</p>
     </footer>
-
-</body>
+  </body>
 </html>
