@@ -261,6 +261,36 @@ footer {
     background:#b02a37;
 
 }
+
+#finalizar-compra{
+
+    display:block;
+
+    margin:20px auto;
+
+    padding:15px 30px;
+
+    background:#28a745;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#finalizar-compra:hover{
+
+    background:#218838;
+
+}
 .controles{
 
     display:flex;

@@ -9,13 +9,17 @@ const contador = document.getElementById("contador-carrito");
 
 // Actualiza el número del carrito
 function actualizarContador() {
+
+    const carritoGuardado = JSON.parse(localStorage.getItem("carrito")) || [];
+
     let cantidadTotal = 0;
 
-    carrito.forEach(producto => {
+    carritoGuardado.forEach(producto => {
         cantidadTotal += producto.cantidad;
     });
 
     contador.textContent = cantidadTotal;
+
 }
 
 // Agregar productos al carrito
@@ -54,3 +58,14 @@ botones.forEach(boton => {
 
 // Mostrar el número al abrir la página
 actualizarContador();
+const botonVaciar = document.getElementById("vaciar-carrito");
+
+botonVaciar.addEventListener("click", () => {
+
+    localStorage.removeItem("carrito");
+
+    carrito.length = 0;
+
+    mostrarCarrito();
+
+});

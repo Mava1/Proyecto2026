@@ -111,3 +111,36 @@ function eliminarProducto(id){
     mostrarCarrito();
 
 }
+
+const botonVaciar = document.getElementById("vaciar-carrito");
+
+botonVaciar.addEventListener("click", () => {
+
+    localStorage.removeItem("carrito");
+
+    carrito.length = 0;
+
+    mostrarCarrito();
+
+});
+const botonFinalizar = document.getElementById("finalizar-compra");
+
+botonFinalizar.addEventListener("click", () => {
+
+    if (carrito.length === 0) {
+
+        alert("El carrito está vacío.");
+
+        return;
+
+    }
+
+    alert("✅ ¡Compra finalizada con éxito!\n\nGracias por elegir Mi Tienda.");
+
+    localStorage.removeItem("carrito");
+
+    carrito.length = 0;
+
+    mostrarCarrito();
+
+});
