@@ -17,48 +17,100 @@
   <body>
     <!-- HEADER -->
     <header>
-      <h1>Mi Tienda</h1>
+      <div class="logo">🛍️ Tienda Live</div>
+
       <nav>
         <ul>
           <li><a href="#inicio">Inicio</a></li>
+
           <li><a href="#productos">Productos</a></li>
+
           <li><a href="#contacto">Contacto</a></li>
+
+          <li>
+            <a href="carrito.html"> 🛒 <span id="contador-carrito">0</span> </a>
+          </li>
         </ul>
       </nav>
     </header>
-
     <!-- MAIN -->
     <main id="inicio">
       <!-- PRODUCTOS -->
       <section id="productos">
-        <h2>Productos</h2>
+        <h2>Nuestros Productos</h2>
+
         <div class="contenedor-productos">
           <div class="card">
-            <img src="images/Apple.jpeg" alt="Producto" />
-            <h3>Producto 1</h3>
-            <p>Descripción breve</p>
+            <img src="images/Apple.jpeg" alt="iPhone" />
+            <h3>iPhone 15</h3>
+            <p class="descripcion">
+              Smartphone Apple con excelente cámara y rendimiento.
+            </p>
+
+            <p class="precio">$1200</p>
+
+            <button
+              class="agregar-carrito"
+              data-id="1"
+              data-nombre="iPhone 15"
+              data-precio="1200"
+              data-imagen="images/Apple.jpeg"
+            >
+              🛒 Agregar al carrito
+            </button>
           </div>
 
           <div class="card">
             <img
               src="images/SmartWatch D20 Y68 + Fone Sem Fio Bluetooth i12 Kit Relógio e Fone de Ouvido - Compatível Android Ios_.jpeg"
-              alt="Producto"
+              alt="SmartWatch"
             />
-            <h3>Producto 2</h3>
-            <p>Descripción breve</p>
+
+            <h3>SmartWatch</h3>
+
+            <p class="descripcion">
+              Reloj inteligente con monitor cardíaco y Bluetooth.
+            </p>
+
+            <p class="precio">$250</p>
+
+            <button
+              class="agregar-carrito"
+              data-id="2"
+              data-nombre="SmartWatch"
+              data-precio="250"
+              data-imagen="images/SmartWatch D20 Y68 + Fone Sem Fio Bluetooth i12 Kit Relógio e Fone de Ouvido - Compatível Android Ios_.jpeg"
+            >
+              🛒 Agregar al carrito
+            </button>
           </div>
 
           <div class="card">
             <img
               src="images/Paguei baratinho e chegou rapidinho ✨.jpeg"
-              alt="Producto"
+              alt="Auriculares"
             />
-            <h3>Producto 3</h3>
-            <p>Descripción breve</p>
+
+            <h3>Auriculares Bluetooth</h3>
+
+            <p class="descripcion">
+              Sonido de alta calidad y batería de larga duración.
+            </p>
+
+            <p class="precio">$90</p>
+
+            <button
+              class="agregar-carrito"
+              data-id="3"
+              data-nombre="Auriculares Bluetooth"
+              data-precio="90"
+              data-imagen="images/Paguei baratinho e chegou rapidinho ✨.jpeg"
+            >
+              🛒 Agregar al carrito
+            </button>
           </div>
         </div>
       </section>
-
       <!-- RESEÑAS -->
       <section id="reseñas">
         <h2>Reseñas</h2>
@@ -147,5 +199,7 @@
     <footer>
       <p>© 2026 Mi Proyecto Web</p>
     </footer>
+
+    <script src="carrito.js"></script>
   </body>
 </html>
